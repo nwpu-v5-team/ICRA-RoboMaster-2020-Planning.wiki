@@ -5,3 +5,4 @@ Welcome to the ICRA-RoboMaster-2020-Planning wiki!
 - [构建](https://github.com/nwpu-v5-team/ICRA-RoboMaster-2020-Planning/wiki/3.%E6%9E%84%E5%BB%BA)
 - [软件架构](https://github.com/nwpu-v5-team/ICRA-RoboMaster-2020-Planning/wiki/4.%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84)
 - [文件目录结构及文件用途说明](https://github.com/nwpu-v5-team/ICRA-RoboMaster-2020-Planning/wiki/5.%E6%96%87%E4%BB%B6%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84%E5%8F%8A%E6%96%87%E4%BB%B6%E7%94%A8%E9%80%94%E8%AF%B4%E6%98%8E)
+- [算法](https://github.com/nwpu-v5-team/ICRA-RoboMaster-2020-Planning/wiki/6.%E7%AE%97%E6%B3%95)
