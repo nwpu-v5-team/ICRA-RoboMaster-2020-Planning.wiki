@@ -2,3 +2,4 @@ Welcome to the ICRA-RoboMaster-2020-Planning wiki!
 
 - [介绍](https://github.com/nwpu-v5-team/ICRA-RoboMaster-2020-Planning/wiki/1.%E4%BB%8B%E7%BB%8D)
 - [效果展示](https://github.com/nwpu-v5-team/ICRA-RoboMaster-2020-Planning/wiki/2.%E6%95%88%E6%9E%9C%E5%B1%95%E7%A4%BA)
+- [构建](https://github.com/nwpu-v5-team/ICRA-RoboMaster-2020-Planning/wiki/3.%E6%9E%84%E5%BB%BA)
